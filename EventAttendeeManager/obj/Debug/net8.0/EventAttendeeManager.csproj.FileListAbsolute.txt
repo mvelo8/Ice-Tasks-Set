@@ -1,0 +1,14 @@
+C:\Users\mvelo\source\repos\EventAttendeeManager\EventAttendeeManager\bin\Debug\net8.0\EventAttendeeManager.exe
+C:\Users\mvelo\source\repos\EventAttendeeManager\EventAttendeeManager\bin\Debug\net8.0\EventAttendeeManager.deps.json
+C:\Users\mvelo\source\repos\EventAttendeeManager\EventAttendeeManager\bin\Debug\net8.0\EventAttendeeManager.runtimeconfig.json
+C:\Users\mvelo\source\repos\EventAttendeeManager\EventAttendeeManager\bin\Debug\net8.0\EventAttendeeManager.dll
+C:\Users\mvelo\source\repos\EventAttendeeManager\EventAttendeeManager\bin\Debug\net8.0\EventAttendeeManager.pdb
+C:\Users\mvelo\source\repos\EventAttendeeManager\EventAttendeeManager\obj\Debug\net8.0\EventAttendeeManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mvelo\source\repos\EventAttendeeManager\EventAttendeeManager\obj\Debug\net8.0\EventAttendeeManager.AssemblyInfoInputs.cache
+C:\Users\mvelo\source\repos\EventAttendeeManager\EventAttendeeManager\obj\Debug\net8.0\EventAttendeeManager.AssemblyInfo.cs
+C:\Users\mvelo\source\repos\EventAttendeeManager\EventAttendeeManager\obj\Debug\net8.0\EventAttendeeManager.csproj.CoreCompileInputs.cache
+C:\Users\mvelo\source\repos\EventAttendeeManager\EventAttendeeManager\obj\Debug\net8.0\EventAttendeeManager.dll
+C:\Users\mvelo\source\repos\EventAttendeeManager\EventAttendeeManager\obj\Debug\net8.0\refint\EventAttendeeManager.dll
+C:\Users\mvelo\source\repos\EventAttendeeManager\EventAttendeeManager\obj\Debug\net8.0\EventAttendeeManager.pdb
+C:\Users\mvelo\source\repos\EventAttendeeManager\EventAttendeeManager\obj\Debug\net8.0\EventAttendeeManager.genruntimeconfig.cache
+C:\Users\mvelo\source\repos\EventAttendeeManager\EventAttendeeManager\obj\Debug\net8.0\ref\EventAttendeeManager.dll
